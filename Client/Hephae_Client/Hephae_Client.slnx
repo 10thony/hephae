@@ -1,0 +1,15 @@
+<Solution>
+  <Project Path="Hephae_Client.Droid/Hephae_Client.Droid.csproj">
+    <Deploy />
+  </Project>
+  <Project Path="Hephae_Client.iOS/Hephae_Client.iOS.csproj">
+    <Deploy />
+  </Project>
+  <Project Path="Hephae_Client.Mac/Hephae_Client.Mac.csproj">
+    <Deploy />
+  </Project>
+  <Project Path="Hephae_Client.WinUI/Hephae_Client.WinUI.csproj">
+    <Platform Project="x64" />
+  </Project>
+  <Project Path="Hephae_Client/Hephae_Client.csproj" />
+</Solution>
