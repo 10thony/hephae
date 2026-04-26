@@ -1,4 +1,4 @@
-namespace C:\projects\jmartinezcobec\Hephae\Server\Models;
+namespace Server.Models;
 
 public class Role
 {

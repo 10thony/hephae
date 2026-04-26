@@ -1,15 +1,22 @@
 <Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="../Hephae-Client-Library/Hephae-Client-Library.csproj" />
   <Project Path="Hephae_Client.Droid/Hephae_Client.Droid.csproj">
-    <Deploy />
+    <Deploy Solution="*|Any CPU" />
   </Project>
   <Project Path="Hephae_Client.iOS/Hephae_Client.iOS.csproj">
-    <Deploy />
+    <Deploy Solution="*|Any CPU" />
   </Project>
   <Project Path="Hephae_Client.Mac/Hephae_Client.Mac.csproj">
-    <Deploy />
+    <Deploy Solution="*|Any CPU" />
   </Project>
   <Project Path="Hephae_Client.WinUI/Hephae_Client.WinUI.csproj">
     <Platform Project="x64" />
   </Project>
-  <Project Path="Hephae_Client/Hephae_Client.csproj" />
+  <Project Path="Hephae_Client/Hephae_Client.csproj">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
 </Solution>

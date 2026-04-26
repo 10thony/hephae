@@ -1,0 +1,2 @@
+-- Depends on: 08_triggers/01_set_updated_at_function.sql
+-- Triggers are defined directly in 01_set_updated_at_function.sql for Oracle.

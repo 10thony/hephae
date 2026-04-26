@@ -1,4 +1,4 @@
-namespace C:\projects\jmartinezcobec\Hephae\Client\Hephae-Client-Library\Models;
+namespace Hephae.Client.Library.Models;
 
 public class User
 {
