@@ -1,4 +1,5 @@
 -- Seed: inv.item (stock consumables; not equipment)
+SET DEFINE OFF
 INSERT INTO inv.item (sku, name, description, category_id, unit_id, reorder_qty)
 SELECT s.sku, s.name, s.d, c.category_id, u.unit_id, s.reorder
 FROM (

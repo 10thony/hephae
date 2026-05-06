@@ -1,0 +1,6 @@
+<Project>
+	<PropertyGroup>
+		<!-- MAUI solutions share Hephae-Client-Library across heads; parallel project builds can copy the same DLL concurrently and lock files. -->
+		<BuildInParallel>false</BuildInParallel>
+	</PropertyGroup>
+</Project>

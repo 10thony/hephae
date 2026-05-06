@@ -1,4 +1,5 @@
 -- Seed: inv.equipment (inherits inv.item)
+SET DEFINE OFF
 INSERT INTO inv.equipment (
     sku, name, description, category_id, unit_id, reorder_qty,
     serial_no, model, manufacturer, purchase_date, warranty_exp, location, status_id, assigned_to

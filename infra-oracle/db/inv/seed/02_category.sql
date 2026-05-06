@@ -1,4 +1,5 @@
 -- Seed: inv.category (lookup)
+SET DEFINE OFF
 INSERT INTO inv.category (name)
 SELECT src.name
 FROM (
